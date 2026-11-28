@@ -579,3 +579,4 @@
 - [ ] Bezzecchi wins MotoGP Valencia sprint after Marquez penalty (https://www.the-race.com/motogp/bezzecchi-wins-motogp-valencia-sprint-after-marquez-penalty/)
 - [ ] F1 Qatar GP: Antonelli takes clean sweep of top spot in practice (https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
 - [ ] F1 Qatar GP: Kimi Antonelli completes practice clean sweep as Mercedes dominates (https://www.motorsport.com/f1/news/f1-qatar-gp-fp3-report/10878644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Antonelli and Mercedes sweep Qatar GP practice (https://www.the-race.com/formula-1/antonelli-and-mercedes-sweep-qatar-gp-practice/)

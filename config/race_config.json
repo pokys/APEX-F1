@@ -21,7 +21,7 @@
   "calibration_source": "outputs/backtest/backtest_season_2026.json",
   "driver_substitutions": [],
   "event_format": "conventional",
-  "event_signal_count": 1,
+  "event_signal_count": 2,
   "fixed_grid": [
     "RUS",
     "ANT",
@@ -37,17 +37,26 @@
     "GAS",
     "BOR",
     "COL",
-    "CAM",
     "HUL",
     "SAI",
     "ALB",
+    "CAM",
     "ALO",
     "STR",
     "BOT",
     "PER"
   ],
-  "generated_at": "2026-11-28T20:42:40Z",
+  "generated_at": "2026-11-28T20:47:25Z",
   "grid_penalties": [
+    {
+      "back_of_grid": false,
+      "driver": "CAM",
+      "pit_lane": false,
+      "places": 3,
+      "sources": [
+        "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf"
+      ]
+    },
     {
       "back_of_grid": false,
       "driver": "PER",
@@ -134,6 +143,15 @@
   "race": "Qatar Grand Prix",
   "race_date": "2026-11-29",
   "race_grid_penalties": [
+    {
+      "back_of_grid": false,
+      "driver": "CAM",
+      "pit_lane": false,
+      "places": 3,
+      "sources": [
+        "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf"
+      ]
+    },
     {
       "back_of_grid": false,
       "driver": "PER",

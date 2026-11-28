@@ -1,11 +1,11 @@
 {
   "by_session": {
     "Q": {
-      "count": 5,
-      "hit_rate": 0.2,
-      "mean_group_overlap": 8.2,
-      "mean_log_loss": 1.939693,
-      "mean_winner_probability": 0.149
+      "count": 6,
+      "hit_rate": 0.166667,
+      "mean_group_overlap": 8.5,
+      "mean_log_loss": 1.869397,
+      "mean_winner_probability": 0.160694
     },
     "R": {
       "count": 5,
@@ -197,13 +197,27 @@
       "season": 2026,
       "session_code": "R",
       "winner_probability": 0.5575
+    },
+    {
+      "actual_winner": "RUS",
+      "archived_at": "2026-11-28T17:42:12+00:00",
+      "group": "top10",
+      "group_overlap": 10,
+      "hit": false,
+      "log_loss": 1.517921,
+      "predicted_winner": "ANT",
+      "race": "Qatar Grand Prix",
+      "round": 22,
+      "season": 2026,
+      "session_code": "Q",
+      "winner_probability": 0.219167
     }
   ],
   "summary": {
-    "count": 12,
-    "hit_rate": 0.416667,
-    "mean_group_overlap": 5.166667,
-    "mean_log_loss": 1.749305,
-    "mean_winner_probability": 0.290181
+    "count": 13,
+    "hit_rate": 0.384615,
+    "mean_group_overlap": 5.538462,
+    "mean_log_loss": 1.731507,
+    "mean_winner_probability": 0.284718
   }
 }

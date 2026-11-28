@@ -611,3 +611,5 @@
 - [ ] The repeat weakness bigger than Antonelli’s Mercedes gripe (https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/)
 - [ ] Verstappen points out why Mercedes has dominated in Qatar (https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
 - [ ] Winners and losers from F1 2026 Qatar Grand Prix qualifying (https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-qatar-grand-prix-qualifying/)
+- [ ] F1 2026 Qatar GP starting grid after two penalties (https://www.the-race.com/formula-1/f1-2026-qatar-gp-starting-grid-after-two-penalties/)
+- [ ] Ferrari floored by poor Qatar GP pace: "We're closer to Racing Bulls than to Red Bull" (https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

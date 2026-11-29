@@ -609,3 +609,4 @@
 - [ ] 2026 F1 Qatar Grand Prix starting grid (https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Alex Marquez hospitalised and will miss Marc's final MotoGP race (https://www.the-race.com/motogp/alex-marquez-hospitalised-and-will-miss-marcs-final-motogp-race/)
 - [ ] 'I teared up' - F1 drivers react to Marquez retirement bombshell (https://www.the-race.com/formula-1/i-teared-up-f1-drivers-react-marc-marquez-retirement/)
+- [ ] Gary Anderson's verdict on first 2027 flip-flop F1 wing (https://www.the-race.com/formula-1/haas-first-2027-flip-flop-f1-wing-gary-anderson-verdict/)

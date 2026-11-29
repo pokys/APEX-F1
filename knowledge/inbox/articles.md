@@ -599,3 +599,6 @@
 - [ ] Ferrari floored by poor Qatar GP pace: "We're closer to Racing Bulls than to Red Bull" (https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Hadjar says Red Bull “could have done better” despite beating Verstappen | Formula 1 (https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/)
 - [ ] “Substantially quicker” turn 12 approach causing “immense” tyre wear – Russell | Formula 1 (https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/)
+
+## 2026-11-29
+- [ ] Mercedes sends “a bit of a message” to F1 rivals with frightening pace in Qatar (https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

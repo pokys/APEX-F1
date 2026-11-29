@@ -620,3 +620,7 @@
 - [ ] A shocked Fernando Alonso assumed Marc Marquez retirement news was fake (https://www.motorsport.com/f1/news/a-shocked-fernando-alonso-assumed-marc-marquez-retirement-news-was-fake/10879016/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Marquez has to settle for second in final MotoGP race (https://www.the-race.com/motogp/marquez-has-to-settle-for-second-in-final-motogp-race/)
 - [ ] Max Verstappen expects "tyres with no rubber left" in Qatar, despite Pirelli simulations (https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Antonelli dominates Qatar GP after unusual Russell damage (https://www.the-race.com/formula-1/antonelli-dominates-qatar-gp-after-unusual-russell-damage/)
+- [ ] F1 2026 Qatar Grand Prix race result (https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/)
+- [ ] F1 drivers pay tribute after Marc Marquez announces MotoGP retirement (https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Five quick takeaways from F1's Qatar GP (https://www.motorsport.com/f1/news/five-quick-takeaways-from-qatar-gp/10879092/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

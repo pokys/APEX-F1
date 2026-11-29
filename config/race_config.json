@@ -3,13 +3,15 @@
     "FP1",
     "FP2",
     "FP3",
-    "Q"
+    "Q",
+    "R"
   ],
   "available_sessions_by_calendar": [
     "FP1",
     "FP2",
     "FP3",
-    "Q"
+    "Q",
+    "R"
   ],
   "available_sessions_ingested": [
     "FP1",
@@ -46,7 +48,7 @@
     "BOT",
     "PER"
   ],
-  "generated_at": "2026-11-29T16:45:04Z",
+  "generated_at": "2026-11-29T17:45:02Z",
   "grid_penalties": [
     {
       "back_of_grid": false,

@@ -610,3 +610,7 @@
 - [ ] Alex Marquez hospitalised and will miss Marc's final MotoGP race (https://www.the-race.com/motogp/alex-marquez-hospitalised-and-will-miss-marcs-final-motogp-race/)
 - [ ] 'I teared up' - F1 drivers react to Marquez retirement bombshell (https://www.the-race.com/formula-1/i-teared-up-f1-drivers-react-marc-marquez-retirement/)
 - [ ] Gary Anderson's verdict on first 2027 flip-flop F1 wing (https://www.the-race.com/formula-1/haas-first-2027-flip-flop-f1-wing-gary-anderson-verdict/)
+- [ ] Calls to shorten Qatar GP stint-length limits resisted (https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/)
+- [ ] George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances (https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] McLaren asks for "clear guidance" as Pirelli maintains Qatar GP stint limit (https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] McLaren requests "clear guidance" as Pirelli maintains Qatar GP stint limit (https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

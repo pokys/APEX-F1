@@ -1,95 +1,95 @@
 {
-  "inputs_hash": "eb2658158eb0b0e8fb134a1876fb0735590838e0a4391920fe55c63e966e0e4c",
+  "inputs_hash": "ad77d26d79142ad4183c67e4b7d2976765336b5b65819be7bdc7d6c42654eff5",
   "season": 2026,
   "source_features": "data/processed/features_season_2026.json",
   "source_summary": "Full Season 2026 Data",
   "teams": [
     {
       "components": {
-        "race_position_gain": 47.047344,
+        "race_position_gain": 45.62952,
         "sprint_execution": 32.60786
       },
-      "strategy_score": 43.437473,
+      "strategy_score": 42.374105,
       "team": "Alpine F1 Team"
     },
     {
       "components": {
-        "race_position_gain": 48.297528,
+        "race_position_gain": 45.625216,
         "sprint_execution": 56.313698
       },
-      "strategy_score": 50.30157,
+      "strategy_score": 48.297337,
       "team": "Aston Martin"
     },
     {
       "components": {
-        "race_position_gain": 55.903568,
+        "race_position_gain": 58.0674,
         "sprint_execution": 46.004063
       },
-      "strategy_score": 53.428692,
+      "strategy_score": 55.051566,
       "team": "Audi"
     },
     {
       "components": {
-        "race_position_gain": 55.519824,
+        "race_position_gain": 57.480456,
         "sprint_execution": 59.925227
       },
-      "strategy_score": 56.621175,
+      "strategy_score": 58.091649,
       "team": "Cadillac F1 Team"
     },
     {
       "components": {
-        "race_position_gain": 54.235512,
+        "race_position_gain": 52.80764,
         "sprint_execution": 61.713113
       },
-      "strategy_score": 56.104912,
+      "strategy_score": 55.034008,
       "team": "Ferrari"
     },
     {
       "components": {
-        "race_position_gain": 46.282824,
+        "race_position_gain": 48.933088,
         "sprint_execution": 91.90904
       },
-      "strategy_score": 57.689378,
+      "strategy_score": 59.677076,
       "team": "Haas F1 Team"
     },
     {
       "components": {
-        "race_position_gain": 52.558288,
+        "race_position_gain": 54.351824,
         "sprint_execution": 13.495172
       },
-      "strategy_score": 42.792509,
+      "strategy_score": 44.137661,
       "team": "McLaren"
     },
     {
       "components": {
-        "race_position_gain": 42.759752,
+        "race_position_gain": 46.32916,
         "sprint_execution": 9.268673
       },
-      "strategy_score": 34.386982,
+      "strategy_score": 37.064038,
       "team": "Mercedes"
     },
     {
       "components": {
-        "race_position_gain": 40.018912,
+        "race_position_gain": 34.287544,
         "sprint_execution": 67.97768
       },
-      "strategy_score": 47.008604,
+      "strategy_score": 42.710078,
       "team": "RB F1 Team"
     },
     {
       "components": {
-        "race_position_gain": 60.971328,
+        "race_position_gain": 59.596088,
         "sprint_execution": 15.503792
       },
-      "strategy_score": 49.604444,
+      "strategy_score": 48.573014,
       "team": "Red Bull"
     },
     {
       "components": {
-        "race_position_gain": 46.405128,
+        "race_position_gain": 46.892072,
         "sprint_execution": 86.351378
       },
-      "strategy_score": 56.39169,
+      "strategy_score": 56.756898,
       "team": "Williams"
     }
   ]

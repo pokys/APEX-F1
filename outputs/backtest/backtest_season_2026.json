@@ -819,9 +819,50 @@
       "predicted_pole": "RUS",
       "race": "Las Vegas Grand Prix",
       "round": 21
+    },
+    {
+      "actual_pole": "RUS",
+      "baseline_favourite": "ANT",
+      "baseline_hit": false,
+      "baseline_log_loss": {
+        "championship_order": 2.593333,
+        "previous_event": 3.401197,
+        "uniform": 3.091042
+      },
+      "event_date": "2026-11-29",
+      "model_only_log_loss": 1.006653,
+      "pole_hit": false,
+      "pole_log_loss": 1.51365,
+      "pole_probabilities": {
+        "ALB": 0.000615,
+        "ALO": 0.000809,
+        "ANT": 0.301375,
+        "BEA": 0.002722,
+        "BOR": 0.001986,
+        "BOT": 0.000476,
+        "CAM": 0.000376,
+        "COL": 0.00375,
+        "GAS": 0.007185,
+        "HAD": 0.027204,
+        "HAM": 0.075626,
+        "HUL": 0.001458,
+        "LAW": 0.009979,
+        "LEC": 0.060328,
+        "LIN": 0.005184,
+        "NOR": 0.085119,
+        "PER": 0.000305,
+        "PIA": 0.021705,
+        "RUS": 0.220105,
+        "SAI": 0.00108,
+        "STR": 0.000254,
+        "VER": 0.172359
+      },
+      "predicted_pole": "ANT",
+      "race": "Qatar Grand Prix",
+      "round": 22
     }
   ],
-  "qualifying_sessions_evaluated": 20,
+  "qualifying_sessions_evaluated": 21,
   "races": [
     {
       "actual_winner": "ANT",
@@ -1700,9 +1741,53 @@
       },
       "winner_hit": true,
       "winner_log_loss": 0.536321
+    },
+    {
+      "actual_winner": "ANT",
+      "baseline_favourite": "ANT",
+      "baseline_hit": true,
+      "baseline_log_loss": {
+        "championship_order": 1.26,
+        "previous_event": 3.401197,
+        "uniform": 3.091042
+      },
+      "brier_podium": 0.051115,
+      "brier_win": 0.031325,
+      "event_date": "2026-11-29",
+      "model_only_log_loss": 1.09896,
+      "podium_overlap": 2,
+      "predicted_winner": "RUS",
+      "race": "Qatar Grand Prix",
+      "round": 22,
+      "win_probabilities": {
+        "ALB": 0.000395,
+        "ALO": 0.000473,
+        "ANT": 0.323305,
+        "BEA": 0.001238,
+        "BOR": 0.000943,
+        "BOT": 0.00034,
+        "CAM": 0.0003,
+        "COL": 0.001649,
+        "GAS": 0.003023,
+        "HAD": 0.006814,
+        "HAM": 0.029325,
+        "HUL": 0.000732,
+        "LAW": 0.004141,
+        "LEC": 0.010914,
+        "LIN": 0.002223,
+        "NOR": 0.090766,
+        "PER": 0.000271,
+        "PIA": 0.011855,
+        "RUS": 0.469136,
+        "SAI": 0.000581,
+        "STR": 0.000251,
+        "VER": 0.041326
+      },
+      "winner_hit": false,
+      "winner_log_loss": 1.12916
     }
   ],
-  "races_evaluated": 20,
+  "races_evaluated": 21,
   "season": 2026,
   "sprints": [
     {
@@ -1971,92 +2056,92 @@
     }
   ],
   "summary": {
-    "baseline_pole_accuracy": 0.3,
+    "baseline_pole_accuracy": 0.285714,
     "baseline_pole_log_loss": {
-      "championship_order": 1.993302,
-      "previous_event": 2.737026,
-      "uniform": 3.086276
+      "championship_order": 2.021875,
+      "previous_event": 2.768653,
+      "uniform": 3.086503
     },
     "baseline_win_log_loss": {
-      "championship_order": 1.876636,
-      "previous_event": 2.632169,
-      "uniform": 3.086276
+      "championship_order": 1.847272,
+      "previous_event": 2.668789,
+      "uniform": 3.086503
     },
-    "baseline_winner_accuracy": 0.35,
-    "best_baseline_pole_log_loss": 1.993302,
-    "best_baseline_win_log_loss": 1.876636,
-    "calibrated_pole_log_loss": 1.791025,
-    "calibrated_win_log_loss": 1.011516,
+    "baseline_winner_accuracy": 0.380952,
+    "best_baseline_pole_log_loss": 2.021875,
+    "best_baseline_win_log_loss": 1.847272,
+    "calibrated_pole_log_loss": 1.777817,
+    "calibrated_win_log_loss": 1.017118,
     "grid_weight_search": {
       "1000.0": {
-        "loss": 1.051012,
+        "loss": 1.062682,
         "noise_scale": 4.0
       },
       "120.0": {
-        "loss": 1.253192,
-        "noise_scale": 1.5
+        "loss": 1.237571,
+        "noise_scale": 1.25
       },
       "16.0": {
-        "loss": 1.676384,
+        "loss": 1.670864,
         "noise_scale": 1.5
       },
       "250.0": {
-        "loss": 1.097732,
+        "loss": 1.087761,
         "noise_scale": 1.5
       },
       "4.0": {
-        "loss": 1.838581,
+        "loss": 1.834381,
         "noise_scale": 1.5
       },
       "400.0": {
-        "loss": 1.055001,
+        "loss": 1.052788,
         "noise_scale": 2.0
       },
       "48.0": {
-        "loss": 1.470687,
+        "loss": 1.460131,
         "noise_scale": 1.5
       },
       "550.0": {
-        "loss": 1.049906,
+        "loss": 1.051897,
         "noise_scale": 3.0
       },
       "750.0": {
-        "loss": 1.050631,
+        "loss": 1.055681,
         "noise_scale": 4.0
       }
     },
-    "mean_brier_podium": 0.075362,
-    "mean_brier_win": 0.021912,
-    "mean_podium_overlap_top3": 1.8,
-    "mean_pole_log_loss": 2.425971,
-    "mean_winner_log_loss": 1.768591,
-    "model_only_pole_log_loss": 1.927641,
-    "model_only_win_log_loss": 1.229506,
+    "mean_brier_podium": 0.074207,
+    "mean_brier_win": 0.02236,
+    "mean_podium_overlap_top3": 1.809524,
+    "mean_pole_log_loss": 2.3468,
+    "mean_winner_log_loss": 1.76286,
+    "model_only_pole_log_loss": 1.883784,
+    "model_only_win_log_loss": 1.223289,
     "noise_scale_search": {
       "qualifying": {
-        "0.75": 2.90699,
-        "1.0": 2.560297,
-        "1.25": 2.357226,
-        "1.5": 2.238684,
-        "2.0": 2.014155,
-        "2.5": 1.922382,
-        "3.0": 1.896662,
-        "4.0": 1.905095
+        "0.75": 2.796077,
+        "1.0": 2.468321,
+        "1.25": 2.276996,
+        "1.5": 2.166755,
+        "2.0": 1.958043,
+        "2.5": 1.875029,
+        "3.0": 1.854508,
+        "4.0": 1.869981
       },
       "race": {
-        "0.75": 1.159911,
-        "1.0": 1.129104,
-        "1.25": 1.113015,
-        "1.5": 1.103718,
-        "2.0": 1.068414,
-        "2.5": 1.062798,
-        "3.0": 1.049906,
-        "4.0": 1.070006
+        "0.75": 1.188193,
+        "1.0": 1.148599,
+        "1.25": 1.126293,
+        "1.5": 1.112333,
+        "2.0": 1.073483,
+        "2.5": 1.065342,
+        "3.0": 1.051897,
+        "4.0": 1.070207
       },
       "simulations_per_event": 1000
     },
-    "pole_accuracy": 0.3,
-    "pole_ece_10_bins": 0.089263,
+    "pole_accuracy": 0.285714,
+    "pole_ece_10_bins": 0.070661,
     "recommended_grid_position_weight": 550.0,
     "recommended_qualifying_noise_scale": 3.0,
     "recommended_race_noise_scale": 3.0,
@@ -2067,16 +2152,16 @@
     "recommended_weekend_form_scale_qualifying": 8.0,
     "recovery_strength_search": {
       "chosen": 0.0,
-      "fixed_loss": 3.246581,
+      "fixed_loss": 3.221626,
       "fixed_weight": 0.0,
       "in_sample": {
-        "0.0": 3.246581,
-        "0.25": 3.244901,
-        "0.5": 3.248314,
-        "1.0": 3.261194,
-        "1.5": 3.287337
+        "0.0": 3.221626,
+        "0.25": 3.217243,
+        "0.5": 3.217644,
+        "1.0": 3.225194,
+        "1.5": 3.246256
       },
-      "leave_one_out_loss": 3.255885
+      "leave_one_out_loss": 3.241608
     },
     "sprint_baseline_win_log_loss": {
       "championship_order": 1.926667,
@@ -2089,35 +2174,35 @@
     "sprints_evaluated": 6,
     "standings_blend_search": {
       "pole": {
-        "loss": 1.791025,
-        "tuned_in_sample_loss": 1.77514,
-        "tuned_leave_one_out_loss": 1.858906,
+        "loss": 1.777817,
+        "tuned_in_sample_loss": 1.751527,
+        "tuned_leave_one_out_loss": 1.825981,
         "tuned_weight": 0.3,
         "weight": 0.5
       },
       "race_order": {
         "chosen": 0.2,
-        "fixed_loss": 3.380044,
+        "fixed_loss": 3.351704,
         "fixed_weight": 0.5,
         "in_sample": {
-          "0.0": 3.533546,
-          "0.1": 3.296329,
-          "0.2": 3.246581,
-          "0.3": 3.25709,
-          "0.4": 3.299655,
-          "0.5": 3.380044,
-          "0.6": 3.513995,
-          "0.7": 3.680549,
-          "0.8": 3.904221,
-          "0.9": 4.194452
+          "0.0": 3.50193,
+          "0.1": 3.271305,
+          "0.2": 3.221626,
+          "0.3": 3.231638,
+          "0.4": 3.272938,
+          "0.5": 3.351704,
+          "0.6": 3.482298,
+          "0.7": 3.64488,
+          "0.8": 3.864101,
+          "0.9": 4.144978
         },
-        "leave_one_out_loss": 3.246581
+        "leave_one_out_loss": 3.221626
       },
       "win": {
         "chosen_weight": 0.2,
-        "loss": 1.115345,
-        "tuned_in_sample_loss": 0.915342,
-        "tuned_leave_one_out_loss": 1.097835,
+        "loss": 1.1176,
+        "tuned_in_sample_loss": 0.922698,
+        "tuned_leave_one_out_loss": 1.098432,
         "tuned_weight": 0.1,
         "weight": 0.5
       }
@@ -2125,39 +2210,39 @@
     "standings_grid_decay_search": {
       "chosen": 0.0,
       "in_sample": {
-        "0.0": 1.115345,
-        "0.1": 1.095443,
-        "0.2": 1.100202,
-        "0.35": 1.129993,
-        "0.5": 1.155056,
-        "0.75": 1.137367,
-        "1.0": 1.118659,
-        "1.5": 1.099147
+        "0.0": 1.1176,
+        "0.1": 1.093936,
+        "0.2": 1.095129,
+        "0.35": 1.120571,
+        "0.5": 1.14308,
+        "0.75": 1.125482,
+        "1.0": 1.108385,
+        "1.5": 1.09364
       },
-      "leave_one_out_loss": 1.43269,
-      "no_decay_loss": 1.115345
+      "leave_one_out_loss": 1.42323,
+      "no_decay_loss": 1.1176
     },
     "weekend_form_scale_search": {
       "chosen": 8.0,
-      "fixed_loss": 2.07465,
+      "fixed_loss": 2.037247,
       "fixed_weight": 1.0,
       "in_sample": {
-        "1.0": 2.07465,
-        "12.0": 1.907553,
-        "16.0": 1.979385,
-        "4.0": 1.951172,
-        "8.0": 1.896662
+        "1.0": 2.037247,
+        "12.0": 1.869387,
+        "16.0": 1.948016,
+        "4.0": 1.909443,
+        "8.0": 1.854508
       },
-      "leave_one_out_loss": 1.964289,
+      "leave_one_out_loss": 1.907831,
       "noise_scale_per_form": {
-        "1.0": 4.0,
+        "1.0": 2.5,
         "12.0": 4.0,
         "16.0": 4.0,
         "4.0": 2.5,
         "8.0": 3.0
       }
     },
-    "win_ece_10_bins": 0.146902,
-    "winner_accuracy": 0.7
+    "win_ece_10_bins": 0.117567,
+    "winner_accuracy": 0.666667
   }
 }

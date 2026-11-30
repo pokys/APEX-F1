@@ -640,3 +640,6 @@
 - [ ] What Qatar damage cost Russell and Verstappen (https://www.the-race.com/formula-1/what-qatar-damage-cost-russell-and-verstappen/)
 - [ ] What was the "crazy" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP? (https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Wolff explains why he told Russell and Antonelli to stop racing each other | Formula 1 (https://www.racefans.net/2026/11/29/wolff-explains-why-he-told-russell-and-antonelli-to-stop-racing-each-other/)
+
+## 2026-11-30
+- [ ] Leclerc hints Hamilton broke secretive new Ferrari racing rules (https://www.the-race.com/formula-1/leclerc-hints-hamilton-broke-secretive-new-ferrari-racing-rules/)

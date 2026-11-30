@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-11-30T01:10:21+00:00",
+  "fetched_at": "2026-11-30T07:11:05+00:00",
   "longitude": 54.6031,
   "race": "Abu Dhabi Grand Prix",
   "season": 2026,
   "sessions": {
     "FP1": {
-      "precipitation_mm": 0.3,
-      "rain_probability": 0.29,
+      "precipitation_mm": 0.2,
+      "rain_probability": 0.27,
       "start": "2026-12-04T09:30:00+00:00",
       "weather_code": 51
     },
@@ -18,7 +18,7 @@
     },
     "FP3": {
       "precipitation_mm": 0.0,
-      "rain_probability": 0.02,
+      "rain_probability": 0.0,
       "start": "2026-12-05T10:30:00+00:00",
       "weather_code": 0
     },

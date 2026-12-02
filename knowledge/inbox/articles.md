@@ -665,3 +665,11 @@
 
 ## 2026-12-02
 - [ ] On This Day: Champion Rosberg shocks Formula 1 by announcing retirement | Brief (https://www.racefans.net/2026/12/02/on-this-day-nico-rosberg-announces-retirement/)
+- [ ] Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together (https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Cadillac given key headstart for first F1 engine (https://www.the-race.com/formula-1/why-cadillac-has-key-head-start-for-its-first-f1-engine/)
+- [ ] Cadillac to run Drugovich and Zhou - not Herta - in F1 test (https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/)
+- [ ] Drugovich and Zhou to drive for Cadillac in post-season testing | Formula 1 (https://www.racefans.net/2026/12/02/drugovich-and-zhou-to-drive-for-cadillac-in-post-season-testing/)
+- [ ] Nico Rosberg reveals how Toto Wolff, Niki Lauda reacted to his shock F1 exit (https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Red Bull vs McLaren, Haas vs Audi and more talking points for the 2026 Abu Dhabi GP | Formula 1 (https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/)
+- [ ] The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance (https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? "Why not" (https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

@@ -1,19 +1,5 @@
 # F1 Article Inbox
 
-## 2026-11-17
-- [ ] Alonso to contest 2027 Dakar Rally with new Aston Martin project (https://www.the-race.com/formula-1/fernando-alonso-2027-dakar-rally-new-aston-martin-project/)
-- [ ] Alonso, Loeb join Aston Martin for 2027 Dakar Rally (https://www.autosport.com/dakar/news/alonso-loeb-join-aston-martin-for-2027-dakar-rally/10875003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
-- [ ] An early season finale? Five talking points for the 2026 Las Vegas Grand Prix | Formula 1 (https://www.racefans.net/2026/11/17/an-early-season-finale-five-talking-points-for-the-2026-las-vegas-grand-prix/)
-- [ ] F1's 'stupid' speed limit to change in 2027? What you need to know (https://www.the-race.com/formula-1/what-f1-looking-to-change-about-stupid-speed-limit-rule/)
-- [ ] Fernando Alonso to return to Dakar Rally with Aston Martin in 2027 (https://www.motorsport.com/dakar/news/fernando-alonso-to-return-to-dakar-rally-with-aston-martin-in-2027/10874907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Spotlight: Alonso to enter Dakar in car Aston Martin designed for Call of Duty | Brief (https://www.racefans.net/2026/11/17/spotlight-alonso-to-enter-dakar-in-car-aston-martin-designed-for-call-of-duty/)
-- [ ] Toto Wolff is not afraid of losing Kimi Antonelli to Ferrari (https://www.motorsport.com/f1/news/toto-wolff-is-not-afraid-of-losing-kimi-antonelli-to-ferrari/10875044/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] All the special liveries for F1's Las Vegas Grand Prix (https://www.the-race.com/formula-1/f1-all-special-liveries-las-vegas-grand-prix/)
-- [ ] Mercedes plans to debut ADUO upgrade on Antonelli's car only (https://www.the-race.com/formula-1/mercedes-plan-to-debut-aduo-upgrade-on-antonellis-car-only/)
-- [ ] Social Media: FIA president indicates agreement reached on next power unit formula | Brief (https://www.racefans.net/2026/11/17/social-media-fia-president-indicates-agreement-reached-on-next-power-unit-formula/)
-- [ ] “He’s beaten Alpine on his own” - Racing Bulls on why it kept Liam Lawson (https://www.motorsport.com/f1/news/alan-permane-liam-lawson-has-been-a-revelation-as-he-earned-2027-racing-bulls-f1-deal/10875104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Toto Wolff explains why George Russell won't get Mercedes’ new turbo in Las Vegas (https://www.motorsport.com/f1/news/toto-wolff-explains-why-george-russell-is-being-denied-mercedes-new-turbo-in-las-vegas/10875150/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-
 ## 2026-11-18
 - [ ] Oscar Piastri set for grid penalty at F1 Las Vegas GP (https://www.motorsport.com/f1/news/oscar-piastri-set-for-grid-penalty-at-f1-las-vegas-gp/10875180/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Toto Wolff details subdued Mercedes F1 celebrations after securing 2026 double (https://www.motorsport.com/f1/news/toto-wolff-celebrated-mercedes-title-with-a-vodka-shot-on-the-plane-with-hamilton-and-russell/10874816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
@@ -662,3 +648,20 @@
 - [ ] What actually went wrong with Lewis Hamilton’s steering wheel in F1 Qatar GP (https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] What time is F1's 2026 Abu Dhabi Grand Prix? Full weekend schedule (https://www.the-race.com/promoted/what-time-is-f1s-2026-abu-dhabi-grand-prix-full-weekend-schedule/)
 - [ ] What would you like to ask Juan Pablo Montoya? (https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Alex Albon marries long-term partner Lily Muni He: "Lifetime contract signed" (https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Alex Albon marries longtime partner Muni 'Lily' He (https://www.the-race.com/extra/alex-albon-marries-longtime-partner-muni-lily-he/)
+- [ ] Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016 (https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Eight things we learned from day one of MotoGP 2027 (https://www.the-race.com/motogp/eight-things-we-learned-from-day-one-of-motogp-2027/)
+- [ ] F1 Abu Dhabi GP 2026: start time, schedule and how to watch (https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-start-time-schedule-how-to-watch/10879708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] F1 Abu Dhabi GP 2026: UK times, schedule and how to watch (https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-uk-times-schedule-how-to-watch/10879706/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi (https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Lewis Hamilton suggests Qatar F1 track changes: "Either that or we don't race here" (https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Liam Lawson apologises for "rude" clash with Arvid Lindblad in F1 Qatar GP (https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice” (https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Quartararo tops MotoGP 2027 test on his Honda debut (https://www.the-race.com/motogp/quartararo-tops-motogp-2027-test-on-his-honda-debut/)
+- [ ] Report: Max Verstappen to compete in Rolex 24 at Daytona (https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP (https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] What this major Liberty change really means for F1 (https://www.the-race.com/business/what-this-major-liberty-change-really-means-for-f1/)
+
+## 2026-12-02
+- [ ] On This Day: Champion Rosberg shocks Formula 1 by announcing retirement | Brief (https://www.racefans.net/2026/12/02/on-this-day-nico-rosberg-announces-retirement/)

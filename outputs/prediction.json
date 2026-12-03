@@ -1,15 +1,15 @@
 {
   "data_freshness": {
-    "days_since_latest_event": 3,
-    "days_until_next_race": 4,
+    "days_since_latest_event": 4,
+    "days_until_next_race": 3,
     "is_stale": false,
     "latest_completed_date": "2026-11-29",
     "latest_completed_event": "Qatar Grand Prix",
     "next_race_date": "2026-12-06",
-    "reference_date": "2026-12-02",
+    "reference_date": "2026-12-03",
     "stale_threshold_days": 21.0
   },
-  "deterministic_run_id": "1c9c4236c3fcc40a2a3f",
+  "deterministic_run_id": "c3f481a739c85909b49b",
   "drivers": [
     {
       "driver_share": 46.1,
@@ -782,7 +782,7 @@
       "weekend_form_delta": 0.0
     }
   ],
-  "generated_at": "2026-12-02T13:40:28Z",
+  "generated_at": "2026-12-03T05:39:29Z",
   "inputs_used": [
     {
       "source": "history_driver",
@@ -797,7 +797,7 @@
   ],
   "integrity": {
     "driver_ratings_hash": "b9789769179d",
-    "race_config_hash": "8f3d615aed5b",
+    "race_config_hash": "ee7d55d393de",
     "team_ratings_hash": "f6b0d4ba3525"
   },
   "prediction_target": "qualifying",

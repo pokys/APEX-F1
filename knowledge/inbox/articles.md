@@ -646,3 +646,8 @@
 
 ## 2026-12-04
 - [ ] Hamilton queries Rosberg’s claim they shared €720,000 bill for Spain 2016 crash | Formula 1 (https://www.racefans.net/2026/12/04/hamilton-queries-rosbergs-claim-they-shared-e720000-bill-for-spain-2016-crash/)
+- [ ] George Russell tests his fiancée's patience with Abu Dhabi "impulse purchase" (https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Nico Rosberg explains why 2014 Bahrain GP sparked Lewis Hamilton fallout (https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP (https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP (https://www.motorsport.com/f1/news/end-of-school-vibes-abu-dhabi-2026-meandering-f1-season-comes-to-a-close/10880303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Social Media: Gasly’s helmet pays tribute to Prost (and Sonic the Hedgehog) | Brief (https://www.racefans.net/2026/12/04/social-media-gaslys-helmet-pays-tribute-to-prost-and-sonic-the-hedgehog/)

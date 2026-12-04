@@ -643,3 +643,6 @@
 - [ ] “I’ll miss him”: Verstappen prepares for final weekend with long-time engineer Lambiase | Formula 1 (https://www.racefans.net/2026/12/03/ill-miss-him-verstappen-prepares-for-final-weekend-with-long-time-engineer-lambiase/)
 - [ ] “There are kids starving today when there’s a trillionaire out there” – Hamilton | Formula 1 (https://www.racefans.net/2026/12/03/there-are-kids-starving-today-when-theres-a-trillionaire-out-there-hamilton/)
 - [ ] Social Media: Drivers meet for end-of-season dinner ahead of final race weekend | Brief (https://www.racefans.net/2026/12/03/social-media-drivers-meet-for-end-of-season-dinner-ahead-of-final-race-weekend/)
+
+## 2026-12-04
+- [ ] Hamilton queries Rosberg’s claim they shared €720,000 bill for Spain 2016 crash | Formula 1 (https://www.racefans.net/2026/12/04/hamilton-queries-rosbergs-claim-they-shared-e720000-bill-for-spain-2016-crash/)

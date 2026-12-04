@@ -660,3 +660,4 @@
 - [ ] Verstappen leads first practice without using soft tyres | Formula 1 (https://www.racefans.net/2026/12/04/verstappen-leads-first-practice-without-using-soft-tyres/)
 - [ ] What happened in 2026 F1 Abu Dhabi GP first practice (https://www.the-race.com/formula-1/what-happened-in-2026-f1-abu-dhabi-gp-first-practice/)
 - [ ] Why Mercedes waited until Abu Dhabi to test prototype Macarena wing (https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot (https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

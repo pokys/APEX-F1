@@ -1,24 +1,24 @@
 {
-  "inputs_hash": "ad77d26d79142ad4183c67e4b7d2976765336b5b65819be7bdc7d6c42654eff5",
+  "inputs_hash": "47e6b9b7f711f569adfb1e1c77d444bc7ade3a86087fbe0f638f1ea8e934861d",
   "season": 2026,
   "source_features": "data/processed/features_season_2026.json",
   "source_summary": "Full Season 2026 Data",
   "teams": [
     {
       "components": {
-        "qualifying_gap_proxy": 49.684594,
+        "qualifying_gap_proxy": 49.38488,
         "qualifying_progression": 55.0915,
         "qualifying_time_gap_proxy": 54.510786,
         "race_pace_proxy": 61.89816,
         "race_position_gain": 46.72214,
         "race_position_proxy": 51.936496,
         "sprint_qualifying_time_gap_proxy": 51.948573,
-        "weekend_pace_proxy": 53.453254
+        "weekend_pace_proxy": 53.324805
       },
-      "qualifying_team_rating": 52.640672,
-      "race_team_rating": 55.334746,
+      "qualifying_team_rating": 52.533631,
+      "race_team_rating": 55.314627,
       "team": "Alpine F1 Team",
-      "team_rating": 54.122413
+      "team_rating": 54.063179
     },
     {
       "components": {
@@ -29,28 +29,28 @@
         "race_position_gain": 46.718912,
         "race_position_proxy": 38.759831,
         "sprint_qualifying_time_gap_proxy": 21.92939,
-        "weekend_pace_proxy": 47.618463
+        "weekend_pace_proxy": 47.197784
       },
-      "qualifying_team_rating": 23.738136,
-      "race_team_rating": 47.465378,
+      "qualifying_team_rating": 23.699893,
+      "race_team_rating": 47.422066,
       "team": "Aston Martin",
-      "team_rating": 36.788119
+      "team_rating": 36.747088
     },
     {
       "components": {
-        "qualifying_gap_proxy": 37.975601,
+        "qualifying_gap_proxy": 37.991374,
         "qualifying_progression": 53.24306,
         "qualifying_time_gap_proxy": 38.814177,
         "race_pace_proxy": 62.103218,
         "race_position_gain": 56.05055,
         "race_position_proxy": 52.776832,
         "sprint_qualifying_time_gap_proxy": 54.972996,
-        "weekend_pace_proxy": 51.451025
+        "weekend_pace_proxy": 51.457785
       },
-      "qualifying_team_rating": 42.844108,
-      "race_team_rating": 56.303656,
+      "qualifying_team_rating": 42.849741,
+      "race_team_rating": 56.304715,
       "team": "Audi",
-      "team_rating": 50.246859
+      "team_rating": 50.249977
     },
     {
       "components": {
@@ -70,35 +70,35 @@
     },
     {
       "components": {
-        "qualifying_gap_proxy": 91.603796,
+        "qualifying_gap_proxy": 92.0,
         "qualifying_progression": 58.40454,
         "qualifying_time_gap_proxy": 71.782878,
         "race_pace_proxy": 68.625878,
         "race_position_gain": 52.10573,
         "race_position_proxy": 67.088133,
         "sprint_qualifying_time_gap_proxy": 77.787889,
-        "weekend_pace_proxy": 58.941717
+        "weekend_pace_proxy": 59.421191
       },
-      "qualifying_team_rating": 76.388331,
-      "race_team_rating": 65.078007,
+      "qualifying_team_rating": 76.557984,
+      "race_team_rating": 65.136486,
       "team": "Ferrari",
-      "team_rating": 70.167653
+      "team_rating": 70.27616
     },
     {
       "components": {
-        "qualifying_gap_proxy": 25.479514,
+        "qualifying_gap_proxy": 25.864075,
         "qualifying_progression": 50.95034,
         "qualifying_time_gap_proxy": 18.4,
         "race_pace_proxy": 58.21557,
         "race_position_gain": 49.199816,
         "race_position_proxy": 46.480979,
         "sprint_qualifying_time_gap_proxy": 40.257421,
-        "weekend_pace_proxy": 50.23569
+        "weekend_pace_proxy": 50.400502
       },
-      "qualifying_team_rating": 28.989646,
-      "race_team_rating": 50.843985,
+      "qualifying_team_rating": 29.126989,
+      "race_team_rating": 50.869799,
       "team": "Haas F1 Team",
-      "team_rating": 41.009532
+      "team_rating": 41.085535
     },
     {
       "components": {
@@ -109,12 +109,12 @@
         "race_position_gain": 53.263868,
         "race_position_proxy": 68.050701,
         "sprint_qualifying_time_gap_proxy": 71.74428,
-        "weekend_pace_proxy": 59.183894
+        "weekend_pace_proxy": 59.159114
       },
-      "qualifying_team_rating": 74.887462,
-      "race_team_rating": 65.626631,
+      "qualifying_team_rating": 74.88521,
+      "race_team_rating": 65.62408,
       "team": "McLaren",
-      "team_rating": 69.794005
+      "team_rating": 69.791589
     },
     {
       "components": {
@@ -125,60 +125,60 @@
         "race_position_gain": 47.24687,
         "race_position_proxy": 70.666058,
         "sprint_qualifying_time_gap_proxy": 72.929204,
-        "weekend_pace_proxy": 62.249933
+        "weekend_pace_proxy": 61.744635
       },
-      "qualifying_team_rating": 77.525747,
-      "race_team_rating": 67.429332,
+      "qualifying_team_rating": 77.479811,
+      "race_team_rating": 67.377307,
       "team": "Mercedes",
-      "team_rating": 71.972719
+      "team_rating": 71.923434
     },
     {
       "components": {
-        "qualifying_gap_proxy": 54.554231,
+        "qualifying_gap_proxy": 53.470764,
         "qualifying_progression": 56.76178,
         "qualifying_time_gap_proxy": 58.060833,
         "race_pace_proxy": 61.174079,
         "race_position_gain": 38.215658,
         "race_position_proxy": 53.198997,
         "sprint_qualifying_time_gap_proxy": 51.481309,
-        "weekend_pace_proxy": 54.349552
+        "weekend_pace_proxy": 53.885209
       },
-      "qualifying_team_rating": 55.741938,
-      "race_team_rating": 54.233312,
+      "qualifying_team_rating": 55.354985,
+      "race_team_rating": 54.160583,
       "team": "RB F1 Team",
-      "team_rating": 54.912194
+      "team_rating": 54.698064
     },
     {
       "components": {
-        "qualifying_gap_proxy": 88.713118,
+        "qualifying_gap_proxy": 89.638319,
         "qualifying_progression": 58.78484,
         "qualifying_time_gap_proxy": 74.705737,
         "race_pace_proxy": 67.621759,
         "race_position_gain": 57.197066,
         "race_position_proxy": 68.311038,
         "sprint_qualifying_time_gap_proxy": 70.782053,
-        "weekend_pace_proxy": 59.024575
+        "weekend_pace_proxy": 59.42109
       },
-      "qualifying_team_rating": 75.843843,
-      "race_team_rating": 65.803496,
+      "qualifying_team_rating": 76.174272,
+      "race_team_rating": 65.865601,
       "team": "Red Bull",
-      "team_rating": 70.321652
+      "team_rating": 70.504503
     },
     {
       "components": {
-        "qualifying_gap_proxy": 9.259074,
+        "qualifying_gap_proxy": 10.194402,
         "qualifying_progression": 51.49768,
         "qualifying_time_gap_proxy": 39.349532,
         "race_pace_proxy": 57.713223,
         "race_position_gain": 47.669054,
         "race_position_proxy": 44.053312,
         "sprint_qualifying_time_gap_proxy": 16.4,
-        "weekend_pace_proxy": 48.025948
+        "weekend_pace_proxy": 48.426803
       },
-      "qualifying_team_rating": 29.060536,
-      "race_team_rating": 49.557912,
+      "qualifying_team_rating": 29.394582,
+      "race_team_rating": 49.620696,
       "team": "Williams",
-      "team_rating": 40.334093
+      "team_rating": 40.518945
     }
   ]
 }

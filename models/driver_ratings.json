@@ -4,18 +4,18 @@
       "components": {
         "consistency": 60.45456,
         "qualifying_gap_pace": 32.043172,
-        "qualifying_pace": 35.072333,
+        "qualifying_pace": 34.975325,
         "qualifying_progression": 54.75096,
         "race_gap_pace": 55.452049,
         "recent_race_form": 35.2,
         "teammate_delta_performance": 30.693636,
         "teammate_qualifying_gap": 44.329326,
-        "weekend_practice_pace": 37.661798
+        "weekend_practice_pace": 37.015075
       },
       "driver": "ALB",
-      "driver_rating": 40.510903,
-      "qualifying_rating": 35.072333,
-      "race_rating": 44.960642,
+      "driver_rating": 40.461692,
+      "qualifying_rating": 34.975325,
+      "race_rating": 44.950537,
       "team": "Williams",
       "wet_rating": 51.933143
     },
@@ -23,18 +23,18 @@
       "components": {
         "consistency": 58.63636,
         "qualifying_gap_pace": 21.320115,
-        "qualifying_pace": 34.469017,
+        "qualifying_pace": 34.335591,
         "qualifying_progression": 53.817246,
         "race_gap_pace": 56.070062,
         "recent_race_form": 37.8,
         "teammate_delta_performance": 63.154288,
         "teammate_qualifying_gap": 59.781679,
-        "weekend_practice_pace": 40.761101
+        "weekend_practice_pace": 39.871598
       },
       "driver": "ALO",
-      "driver_rating": 43.118745,
-      "qualifying_rating": 34.469017,
-      "race_rating": 50.195795,
+      "driver_rating": 43.051059,
+      "qualifying_rating": 34.335591,
+      "race_rating": 50.181897,
       "team": "Aston Martin",
       "wet_rating": 72.857143
     },
@@ -42,18 +42,18 @@
       "components": {
         "consistency": 73.1818,
         "qualifying_gap_pace": 69.560623,
-        "qualifying_pace": 66.078967,
+        "qualifying_pace": 65.996027,
         "qualifying_progression": 62.306766,
         "race_gap_pace": 78.11982,
         "recent_race_form": 73.333334,
         "teammate_delta_performance": 74.35405,
         "teammate_qualifying_gap": 49.432316,
-        "weekend_practice_pace": 70.645541
+        "weekend_practice_pace": 70.092612
       },
       "driver": "ANT",
-      "driver_rating": 70.459907,
-      "qualifying_rating": 66.078967,
-      "race_rating": 74.044312,
+      "driver_rating": 70.417832,
+      "qualifying_rating": 65.996027,
+      "race_rating": 74.035672,
       "team": "Mercedes",
       "wet_rating": 51.185817
     },
@@ -61,18 +61,18 @@
       "components": {
         "consistency": 64.09092,
         "qualifying_gap_pace": 14.0,
-        "qualifying_pace": 30.479745,
+        "qualifying_pace": 30.51101,
         "qualifying_progression": 55.920186,
         "race_gap_pace": 55.131401,
         "recent_race_form": 46.466666,
         "teammate_delta_performance": 36.088606,
         "teammate_qualifying_gap": 20.0,
-        "weekend_practice_pace": 45.047988
+        "weekend_practice_pace": 45.256421
       },
       "driver": "BEA",
-      "driver_rating": 40.682055,
-      "qualifying_rating": 30.479745,
-      "race_rating": 49.029399,
+      "driver_rating": 40.697915,
+      "qualifying_rating": 30.51101,
+      "race_rating": 49.032656,
       "team": "Haas F1 Team",
       "wet_rating": 65.092674
     },
@@ -80,18 +80,18 @@
       "components": {
         "consistency": 71.36364,
         "qualifying_gap_pace": 14.0,
-        "qualifying_pace": 31.595673,
+        "qualifying_pace": 31.678367,
         "qualifying_progression": 56.511954,
         "race_gap_pace": 60.432932,
         "recent_race_form": 49.066666,
         "teammate_delta_performance": 40.20924,
         "teammate_qualifying_gap": 20.0,
-        "weekend_practice_pace": 47.098262
+        "weekend_practice_pace": 47.649559
       },
       "driver": "BOR",
-      "driver_rating": 43.550932,
-      "qualifying_rating": 31.595673,
-      "race_rating": 53.332508,
+      "driver_rating": 43.592882,
+      "qualifying_rating": 31.678367,
+      "race_rating": 53.341122,
       "team": "Audi",
       "wet_rating": 29.580074
     },
@@ -118,18 +118,18 @@
       "components": {
         "consistency": 75.0,
         "qualifying_gap_pace": 15.146865,
-        "qualifying_pace": 28.000236,
+        "qualifying_pace": 27.980265,
         "qualifying_progression": 53.74071,
         "race_gap_pace": 40.011114,
         "recent_race_form": 36.933334,
         "teammate_delta_performance": 33.2,
         "teammate_qualifying_gap": 20.0,
-        "weekend_practice_pace": 40.382918
+        "weekend_practice_pace": 40.26575
       },
       "driver": "CAM",
-      "driver_rating": 36.503922,
-      "qualifying_rating": 28.000236,
-      "race_rating": 43.461484,
+      "driver_rating": 36.493791,
+      "qualifying_rating": 27.980265,
+      "race_rating": 43.459404,
       "team": "Haas F1 Team",
       "wet_rating": 48.430144
     },
@@ -137,18 +137,18 @@
       "components": {
         "consistency": 69.54544,
         "qualifying_gap_pace": 46.789926,
-        "qualifying_pace": 45.330807,
+        "qualifying_pace": 45.378348,
         "qualifying_progression": 57.617226,
         "race_gap_pace": 60.078617,
         "recent_race_form": 54.266666,
         "teammate_delta_performance": 41.95658,
         "teammate_qualifying_gap": 41.51001,
-        "weekend_practice_pace": 46.615157
+        "weekend_practice_pace": 46.932098
       },
       "driver": "COL",
-      "driver_rating": 51.220868,
-      "qualifying_rating": 45.330807,
-      "race_rating": 56.040008,
+      "driver_rating": 51.244985,
+      "qualifying_rating": 45.378348,
+      "race_rating": 56.04496,
       "team": "Alpine F1 Team",
       "wet_rating": 50.664017
     },
@@ -156,18 +156,18 @@
       "components": {
         "consistency": 71.36364,
         "qualifying_gap_pace": 52.542657,
-        "qualifying_pace": 52.71765,
+        "qualifying_pace": 52.780056,
         "qualifying_progression": 59.547474,
         "race_gap_pace": 58.510772,
         "recent_race_form": 53.4,
         "teammate_delta_performance": 58.043406,
         "teammate_qualifying_gap": 57.185522,
-        "weekend_practice_pace": 53.056522
+        "weekend_practice_pace": 53.472562
       },
       "driver": "GAS",
-      "driver_rating": 56.069362,
-      "qualifying_rating": 52.71765,
-      "race_rating": 58.811672,
+      "driver_rating": 56.10102,
+      "qualifying_rating": 52.780056,
+      "race_rating": 58.818173,
       "team": "Alpine F1 Team",
       "wet_rating": 39.844051
     },
@@ -175,18 +175,18 @@
       "components": {
         "consistency": 70.78948,
         "qualifying_gap_pace": 68.611793,
-        "qualifying_pace": 60.29412,
+        "qualifying_pace": 60.337015,
         "qualifying_progression": 62.814564,
         "race_gap_pace": 58.543211,
         "recent_race_form": 59.466666,
         "teammate_delta_performance": 22.0,
         "teammate_qualifying_gap": 43.356949,
-        "weekend_practice_pace": 61.549932
+        "weekend_practice_pace": 61.835899
       },
       "driver": "HAD",
-      "driver_rating": 57.906106,
-      "qualifying_rating": 60.29412,
-      "race_rating": 55.952276,
+      "driver_rating": 57.927867,
+      "qualifying_rating": 60.337015,
+      "race_rating": 55.956745,
       "team": "Red Bull",
       "wet_rating": 60.636554
     },
@@ -194,18 +194,18 @@
       "components": {
         "consistency": 73.1818,
         "qualifying_gap_pace": 66.844881,
-        "qualifying_pace": 61.39019,
+        "qualifying_pace": 61.318363,
         "qualifying_progression": 61.195212,
         "race_gap_pace": 69.257141,
         "recent_race_form": 62.933334,
         "teammate_delta_performance": 52.099706,
         "teammate_qualifying_gap": 43.918941,
-        "weekend_practice_pace": 62.83057
+        "weekend_practice_pace": 62.351729
       },
       "driver": "HAM",
-      "driver_rating": 63.31665,
-      "qualifying_rating": 61.39019,
-      "race_rating": 64.892844,
+      "driver_rating": 63.280212,
+      "qualifying_rating": 61.318363,
+      "race_rating": 64.885362,
       "team": "Ferrari",
       "wet_rating": 51.076634
     },
@@ -213,18 +213,18 @@
       "components": {
         "consistency": 67.72728,
         "qualifying_gap_pace": 53.83358,
-        "qualifying_pace": 49.797083,
+        "qualifying_pace": 49.961997,
         "qualifying_progression": 57.325554,
         "race_gap_pace": 58.521352,
         "recent_race_form": 53.4,
         "teammate_delta_performance": 59.79076,
         "teammate_qualifying_gap": 53.741617,
-        "weekend_practice_pace": 45.523181
+        "weekend_practice_pace": 46.622606
       },
       "driver": "HUL",
-      "driver_rating": 54.354572,
-      "qualifying_rating": 49.797083,
-      "race_rating": 58.083427,
+      "driver_rating": 54.438232,
+      "qualifying_rating": 49.961997,
+      "race_rating": 58.100606,
       "team": "Audi",
       "wet_rating": 64.304046
     },
@@ -232,18 +232,18 @@
       "components": {
         "consistency": 73.1818,
         "qualifying_gap_pace": 61.20764,
-        "qualifying_pace": 55.612481,
+        "qualifying_pace": 55.494726,
         "qualifying_progression": 60.208308,
         "race_gap_pace": 53.174696,
         "recent_race_form": 56.0,
         "teammate_delta_performance": 78.0,
         "teammate_qualifying_gap": 51.763779,
-        "weekend_practice_pace": 50.614102
+        "weekend_practice_pace": 49.829069
       },
       "driver": "LAW",
-      "driver_rating": 58.902832,
-      "qualifying_rating": 55.612481,
-      "race_rating": 61.594938,
+      "driver_rating": 58.843096,
+      "qualifying_rating": 55.494726,
+      "race_rating": 61.582671,
       "team": "RB F1 Team",
       "wet_rating": 64.351354
     },
@@ -251,18 +251,18 @@
       "components": {
         "consistency": 69.54544,
         "qualifying_gap_pace": 72.346375,
-        "qualifying_pace": 67.550643,
+        "qualifying_pace": 67.5517,
         "qualifying_progression": 61.93296,
         "race_gap_pace": 64.242005,
         "recent_race_form": 60.333334,
         "teammate_delta_performance": 47.900294,
         "teammate_qualifying_gap": 57.941303,
-        "weekend_practice_pace": 68.343194
+        "weekend_practice_pace": 68.350241
       },
       "driver": "LEC",
-      "driver_rating": 64.552002,
-      "qualifying_rating": 67.550643,
-      "race_rating": 62.098569,
+      "driver_rating": 64.552538,
+      "qualifying_rating": 67.5517,
+      "race_rating": 62.098679,
       "team": "Ferrari",
       "wet_rating": 55.087726
     },
@@ -270,18 +270,18 @@
       "components": {
         "consistency": 67.72728,
         "qualifying_gap_pace": 48.525014,
-        "qualifying_pace": 45.430373,
+        "qualifying_pace": 45.246477,
         "qualifying_progression": 60.705576,
         "race_gap_pace": 64.531863,
         "recent_race_form": 36.066666,
         "teammate_delta_performance": 22.0,
         "teammate_qualifying_gap": 22.084976,
-        "weekend_practice_pace": 52.324234
+        "weekend_practice_pace": 51.098258
       },
       "driver": "LIN",
-      "driver_rating": 47.356744,
-      "qualifying_rating": 45.430373,
-      "race_rating": 48.932865,
+      "driver_rating": 47.263455,
+      "qualifying_rating": 45.246477,
+      "race_rating": 48.913709,
       "team": "RB F1 Team",
       "wet_rating": 45.355886
     },
@@ -289,18 +289,18 @@
       "components": {
         "consistency": 67.72728,
         "qualifying_gap_pace": 72.658134,
-        "qualifying_pace": 67.417392,
+        "qualifying_pace": 67.587957,
         "qualifying_progression": 63.0,
         "race_gap_pace": 72.689142,
         "recent_race_form": 75.066666,
         "teammate_delta_performance": 61.688992,
         "teammate_qualifying_gap": 57.095508,
-        "weekend_practice_pace": 66.312953
+        "weekend_practice_pace": 67.450049
       },
       "driver": "NOR",
-      "driver_rating": 68.988605,
-      "qualifying_rating": 67.417392,
-      "race_rating": 70.274142,
+      "driver_rating": 69.075131,
+      "qualifying_rating": 67.587957,
+      "race_rating": 70.291909,
       "team": "McLaren",
       "wet_rating": 36.489171
     },
@@ -308,18 +308,18 @@
       "components": {
         "consistency": 64.09092,
         "qualifying_gap_pace": 14.0,
-        "qualifying_pace": 26.583166,
+        "qualifying_pace": 26.527952,
         "qualifying_progression": 50.999994,
         "race_gap_pace": 53.242545,
         "recent_race_form": 32.6,
         "teammate_delta_performance": 59.128098,
         "teammate_qualifying_gap": 51.349723,
-        "weekend_practice_pace": 30.491638
+        "weekend_practice_pace": 30.123545
       },
       "driver": "PER",
-      "driver_rating": 38.11613,
-      "qualifying_rating": 26.583166,
-      "race_rating": 47.552191,
+      "driver_rating": 38.08812,
+      "qualifying_rating": 26.527952,
+      "race_rating": 47.546439,
       "team": "Cadillac F1 Team",
       "wet_rating": 49.095623
     },
@@ -327,18 +327,18 @@
       "components": {
         "consistency": 69.54544,
         "qualifying_gap_pace": 60.377694,
-        "qualifying_pace": 58.314731,
+        "qualifying_pace": 58.276806,
         "qualifying_progression": 61.482366,
         "race_gap_pace": 62.133234,
         "recent_race_form": 71.6,
         "teammate_delta_performance": 38.310994,
         "teammate_qualifying_gap": 38.01234,
-        "weekend_practice_pace": 63.235795
+        "weekend_practice_pace": 62.982965
       },
       "driver": "PIA",
-      "driver_rating": 60.514171,
-      "qualifying_rating": 58.314731,
-      "race_rating": 62.313713,
+      "driver_rating": 60.494932,
+      "qualifying_rating": 58.276806,
+      "race_rating": 62.309763,
       "team": "McLaren",
       "wet_rating": 37.027697
     },
@@ -346,18 +346,18 @@
       "components": {
         "consistency": 69.54544,
         "qualifying_gap_pace": 76.515535,
-        "qualifying_pace": 69.738494,
+        "qualifying_pace": 69.732023,
         "qualifying_progression": 63.0,
         "race_gap_pace": 65.114702,
         "recent_race_form": 69.0,
         "teammate_delta_performance": 25.64595,
         "teammate_qualifying_gap": 50.824476,
-        "weekend_practice_pace": 71.109367
+        "weekend_practice_pace": 71.066227
       },
       "driver": "RUS",
-      "driver_rating": 65.352517,
-      "qualifying_rating": 69.738494,
-      "race_rating": 61.763991,
+      "driver_rating": 65.349235,
+      "qualifying_rating": 69.732023,
+      "race_rating": 61.763317,
       "team": "Mercedes",
       "wet_rating": 27.142857
     },
@@ -365,18 +365,18 @@
       "components": {
         "consistency": 69.54544,
         "qualifying_gap_pace": 32.302566,
-        "qualifying_pace": 35.187981,
+        "qualifying_pace": 35.152238,
         "qualifying_progression": 55.947942,
         "race_gap_pace": 53.938842,
         "recent_race_form": 45.6,
         "teammate_delta_performance": 69.306364,
         "teammate_qualifying_gap": 40.135311,
-        "weekend_practice_pace": 39.121135
+        "weekend_practice_pace": 38.882846
       },
       "driver": "SAI",
-      "driver_rating": 45.978806,
-      "qualifying_rating": 35.187981,
-      "race_rating": 54.807662,
+      "driver_rating": 45.960674,
+      "qualifying_rating": 35.152238,
+      "race_rating": 54.803939,
       "team": "Williams",
       "wet_rating": 50.641697
     },
@@ -384,18 +384,18 @@
       "components": {
         "consistency": 49.54544,
         "qualifying_gap_pace": 14.0,
-        "qualifying_pace": 25.049957,
+        "qualifying_pace": 24.891231,
         "qualifying_progression": 51.435576,
         "race_gap_pace": 51.138514,
         "recent_race_form": 30.866666,
         "teammate_delta_performance": 36.845712,
         "teammate_qualifying_gap": 34.215318,
-        "weekend_practice_pace": 32.765508
+        "weekend_practice_pace": 31.707334
       },
       "driver": "STR",
-      "driver_rating": 33.457517,
-      "qualifying_rating": 25.049957,
-      "race_rating": 40.33643,
+      "driver_rating": 33.376997,
+      "qualifying_rating": 24.891231,
+      "race_rating": 40.319896,
       "team": "Aston Martin",
       "wet_rating": 58.842737
     },
@@ -403,23 +403,23 @@
       "components": {
         "consistency": 67.72728,
         "qualifying_gap_pace": 76.756867,
-        "qualifying_pace": 68.642307,
+        "qualifying_pace": 68.741092,
         "qualifying_progression": 61.29918,
         "race_gap_pace": 76.136784,
         "recent_race_form": 75.933334,
         "teammate_delta_performance": 78.0,
         "teammate_qualifying_gap": 57.915806,
-        "weekend_practice_pace": 67.83929
+        "weekend_practice_pace": 68.497855
       },
       "driver": "VER",
-      "driver_rating": 71.585642,
-      "qualifying_rating": 68.642307,
-      "race_rating": 73.993826,
+      "driver_rating": 71.635755,
+      "qualifying_rating": 68.741092,
+      "race_rating": 74.004116,
       "team": "Red Bull",
       "wet_rating": 44.752537
     }
   ],
-  "inputs_hash": "47e6b9b7f711f569adfb1e1c77d444bc7ade3a86087fbe0f638f1ea8e934861d",
+  "inputs_hash": "a6e31bfdd47c2eab6f36aa45e3172a58e801b0bd351b6a2731341a945b81e1a6",
   "season": 2026,
   "source_features": "data/processed/features_season_2026.json",
   "source_summary": "Full Season 2026 Data"

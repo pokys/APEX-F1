@@ -680,3 +680,4 @@
 - [ ] Stroll reprimanded for impeding Piastri after accidentally triggering pit lane speed limiter | Formula 1 (https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/)
 - [ ] Winners and losers from F1 2026 Abu Dhabi GP Friday practice (https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/)
 - [ ] What's left Mercedes and Ferrari adrift of McLaren and Red Bull (https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/)
+- [ ] "Half a second off" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance (https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

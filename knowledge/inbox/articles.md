@@ -621,3 +621,5 @@
 ## 2026-12-05
 - [ ] On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP | Brief (https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/)
 - [ ] ‘They’re little traumatised kids’: Wolff’s take on why F1 drivers find it hard to put the team first | Formula 1 (https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/)
+- [ ] Pirelli to boost F1 strategy with softest C6 compound for 2027 (https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Pirelli to boost F1 strategy with softest C6 compound for 2027 (https://www.motorsport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

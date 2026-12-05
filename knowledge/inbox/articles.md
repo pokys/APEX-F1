@@ -672,3 +672,4 @@
 - [ ] McLaren explains pace swing after Abu Dhabi GP qualifying deficit (https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
 - [ ] McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | Formula 1 (https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/)
 - [ ] Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale (https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Three factors behind F1's Abu Dhabi pecking order shake-up (https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up/)

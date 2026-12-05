@@ -634,3 +634,6 @@
 - [ ] Norris leads Russell in uneventful final practice session at Yas Marina | Formula 1 (https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/)
 - [ ] Spotlight: Red Bull adds rotary engine to turn 1987 F1 chassis into drift car | Brief (https://www.racefans.net/2026/12/05/spotlight-red-bull-adds-rotary-engine-to-turn-1987-f1-chassis-into-drift-car/)
 - [ ] What happened in final F1 practice session of 2026 at Abu Dhabi GP (https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest/)
+- [ ] Ferrari boss finds F2 drivers harder to manage than Lewis Hamilton and Charles Leclerc (https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Gary Anderson's verdict as Mercedes introduces revolving rear wing (https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict/)
+- [ ] What happened in final F1 practice session of 2026 (https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest/)

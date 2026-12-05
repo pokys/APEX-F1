@@ -620,3 +620,4 @@
 
 ## 2026-12-05
 - [ ] On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP | Brief (https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/)
+- [ ] ‘They’re little traumatised kids’: Wolff’s take on why F1 drivers find it hard to put the team first | Formula 1 (https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/)

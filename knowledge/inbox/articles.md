@@ -637,3 +637,4 @@
 - [ ] Ferrari boss finds F2 drivers harder to manage than Lewis Hamilton and Charles Leclerc (https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Gary Anderson's verdict as Mercedes introduces revolving rear wing (https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict/)
 - [ ] What happened in final F1 practice session of 2026 (https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest/)
+- [ ] ‘Little traumatised kids’: Wolff’s take on why F1 drivers find it hard to put the team first | Formula 1 (https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/)

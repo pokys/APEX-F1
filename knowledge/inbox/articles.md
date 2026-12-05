@@ -639,3 +639,5 @@
 - [ ] What happened in final F1 practice session of 2026 (https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest/)
 - [ ] ‘Little traumatised kids’: Wolff’s take on why F1 drivers find it hard to put the team first | Formula 1 (https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/)
 - [ ] Featured Comment: Stroll got “lenient” penalty for Piastri incident | Formula 1 (https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/)
+- [ ] Inside Lewis Hamilton's sold-out $19,500 suite at the F1 Abu Dhabi GP (https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Social Media: Albon wears special helmet for final grand prix with race engineer Urwin | Brief (https://www.racefans.net/2026/12/05/social-media-albon-wears-special-helmet-for-final-grand-prix-with-race-engineer-urwin/)

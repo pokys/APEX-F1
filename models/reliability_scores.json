@@ -1,27 +1,27 @@
 {
-  "inputs_hash": "18a4046f7bbc3916c0f1cc2fa5764017ed5e145c770fb8ad444fd5e8d7dfb48e",
+  "inputs_hash": "9b2e6a1039bdf7fcea558a0e93bcd17ea55117551c2547361ff70777cd6404a1",
   "season": 2026,
   "source_features": "data/processed/features_season_2026.json",
   "source_summary": "Full Season 2026 Data",
   "teams": [
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.113636,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.108696,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.126351,
+      "dnf_probability": 0.121286,
       "grid_penalty_rate": 0.068182,
-      "reliability_score": 87.364938,
+      "reliability_score": 87.871437,
       "team": "Alpine F1 Team"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.522727,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.5,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
       "dnf_probability": 0.45,
       "grid_penalty_rate": 0.047619,
@@ -30,110 +30,110 @@
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.136364,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.152174,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.145582,
+      "dnf_probability": 0.158322,
       "grid_penalty_rate": 0.02381,
-      "reliability_score": 85.4418,
+      "reliability_score": 84.167756,
       "team": "Audi"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.386364,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.391304,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.35712,
+      "dnf_probability": 0.362026,
       "grid_penalty_rate": 0.0,
-      "reliability_score": 64.287954,
+      "reliability_score": 63.797422,
       "team": "Cadillac F1 Team"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.090909,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.086957,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.10712,
+      "dnf_probability": 0.102767,
       "grid_penalty_rate": 0.068182,
-      "reliability_score": 89.287992,
+      "reliability_score": 89.723278,
       "team": "Ferrari"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.159091,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.152174,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.164813,
+      "dnf_probability": 0.158322,
       "grid_penalty_rate": 0.023256,
-      "reliability_score": 83.518746,
+      "reliability_score": 84.167756,
       "team": "Haas F1 Team"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.159091,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.152174,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.164813,
+      "dnf_probability": 0.158322,
       "grid_penalty_rate": 0.073171,
-      "reliability_score": 83.518746,
+      "reliability_score": 84.167756,
       "team": "McLaren"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.090909,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.086957,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.10712,
+      "dnf_probability": 0.102767,
       "grid_penalty_rate": 0.113636,
-      "reliability_score": 89.287992,
+      "reliability_score": 89.723278,
       "team": "Mercedes"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.113636,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.130435,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.126351,
+      "dnf_probability": 0.139804,
       "grid_penalty_rate": 0.093023,
-      "reliability_score": 87.364938,
+      "reliability_score": 86.019596,
       "team": "RB F1 Team"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.136364,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.130435,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.145582,
+      "dnf_probability": 0.139804,
       "grid_penalty_rate": 0.093023,
-      "reliability_score": 85.4418,
+      "reliability_score": 86.019596,
       "team": "Red Bull"
     },
     {
       "components": {
-        "field_dnf_rate": 0.196281,
-        "observed_dnf_rate": 0.25,
+        "field_dnf_rate": 0.193676,
+        "observed_dnf_rate": 0.23913,
         "signal_adjustment": 0.0,
-        "starts": 44.0
+        "starts": 46.0
       },
-      "dnf_probability": 0.241736,
+      "dnf_probability": 0.232396,
       "grid_penalty_rate": 0.097561,
-      "reliability_score": 75.826446,
+      "reliability_score": 76.760393,
       "team": "Williams"
     }
   ]

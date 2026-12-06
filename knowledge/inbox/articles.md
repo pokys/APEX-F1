@@ -671,3 +671,5 @@
 - [ ] Why Hadjar fell from pole to eighth (https://www.the-race.com/formula-1/isack-hadjar-abu-dhabi-gp-f1-slump-explained/)
 - [ ] Winners and losers from F1's 2026 Abu Dhabi Grand Prix (https://www.the-race.com/formula-1/winners-losers-f1-2026-abu-dhabi-grand-prix/)
 - [ ] Winners and losers from F1's absorbing Abu Dhabi GP season finale (https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] McLaren considering right of review request after "disappointing" Lando Norris penalty (https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Our verdict on McLaren's $10million-losing penalty (https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/)

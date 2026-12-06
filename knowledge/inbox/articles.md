@@ -661,3 +661,6 @@
 - [ ] Verstappen wins Abu Dhabi GP, stewards decide McLaren-Red Bull fight (https://www.the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight/)
 - [ ] Vote for your 2026 Abu Dhabi Grand Prix Driver of the Weekend | Formula 1 (https://www.racefans.net/2026/12/06/vote-for-your-2026-abu-dhabi-grand-prix-driver-of-the-weekend/)
 - [ ] Yas Marina win is “emotional” for Verstappen after uncle’s death | Formula 1 (https://www.racefans.net/2026/12/06/yas-marina-win-is-emotional-for-verstappen-after-uncles-death/)
+- [ ] Piastri suspects late pit stop cost him best chance to win | Formula 1 (https://www.racefans.net/2026/12/06/piastri-suspects-late-pit-stop-cost-him-best-chance-to-win/)
+- [ ] Social Media: Taponen’s fire causes red flag in Formula 2 finale | Brief (https://www.racefans.net/2026/12/06/social-media-taponens-fire-causes-red-flag-in-formula-2-finale/)
+- [ ] Verstappen is “very happy that I never have to drive this car again” | Formula 1 (https://www.racefans.net/2026/12/06/verstappen-is-very-happy-that-i-never-have-to-drive-this-car-again/)

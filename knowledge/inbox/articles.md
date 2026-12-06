@@ -605,3 +605,9 @@
 - [ ] Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale (https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Three factors behind F1's Abu Dhabi pecking order shake-up (https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up/)
 - [ ] The key details in Hadjar's Verstappen-beating Abu Dhabi pole lap (https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/)
+
+## 2026-12-06
+- [ ] 'Dirty Money' - McLaren joins Cadillac F1 sale talk criticism (https://www.the-race.com/formula-1/mclaren-joins-mercedes-in-criticising-rumoured-cadillac-f1-sale/)
+- [ ] How Isack Hadjar raised his game in F1: 'Watching the other guys drive made me hungry' (https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Will Max Verstappen help Isack Hadjar to his first F1 victory? (https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target' (https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)

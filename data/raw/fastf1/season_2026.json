@@ -369,7 +369,7 @@
       }
     }
   ],
-  "cutoff_date": "2026-12-06",
+  "cutoff_date": "2026-12-07",
   "events": [
     {
       "country": "Australia",
@@ -41312,34 +41312,34 @@
               "time": "0 days 00:00:02.315000"
             },
             {
-              "abbreviation": "NOR",
+              "abbreviation": "RUS",
               "classified_position": "4",
-              "driver_number": "1",
-              "full_name": "Lando Norris",
-              "grid_position": 7,
+              "driver_number": "63",
+              "full_name": "George Russell",
+              "grid_position": 3,
               "points": 12.0,
               "position": 4,
               "q1": null,
               "q2": null,
               "q3": null,
               "status": "Finished",
-              "team_name": "McLaren",
-              "time": "0 days 00:00:08.790000"
+              "team_name": "Mercedes",
+              "time": "0 days 00:00:09.533000"
             },
             {
-              "abbreviation": "RUS",
+              "abbreviation": "NOR",
               "classified_position": "5",
-              "driver_number": "63",
-              "full_name": "George Russell",
-              "grid_position": 3,
+              "driver_number": "1",
+              "full_name": "Lando Norris",
+              "grid_position": 7,
               "points": 10.0,
               "position": 5,
               "q1": null,
               "q2": null,
               "q3": null,
               "status": "Finished",
-              "team_name": "Mercedes",
-              "time": "0 days 00:00:09.533000"
+              "team_name": "McLaren",
+              "time": "0 days 00:00:13.790000"
             },
             {
               "abbreviation": "HAM",

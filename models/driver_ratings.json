@@ -46,14 +46,14 @@
         "qualifying_progression": 62.436888,
         "race_gap_pace": 78.836408,
         "recent_race_form": 75.066666,
-        "teammate_delta_performance": 72.675492,
+        "teammate_delta_performance": 71.54068,
         "teammate_qualifying_gap": 51.415915,
         "weekend_practice_pace": 69.657307
       },
       "driver": "ANT",
-      "driver_rating": 70.966324,
+      "driver_rating": 70.875303,
       "qualifying_rating": 66.579517,
-      "race_rating": 74.55553,
+      "race_rating": 74.390037,
       "team": "Mercedes",
       "wet_rating": 50.947194
     },
@@ -291,18 +291,18 @@
         "qualifying_gap_pace": 72.279321,
         "qualifying_pace": 67.252912,
         "qualifying_progression": 63.0,
-        "race_gap_pace": 73.65497,
-        "recent_race_form": 72.466666,
-        "teammate_delta_performance": 57.524412,
+        "race_gap_pace": 73.09418,
+        "recent_race_form": 71.6,
+        "teammate_delta_performance": 56.3896,
         "teammate_qualifying_gap": 56.82418,
         "weekend_practice_pace": 68.339071
       },
       "driver": "NOR",
-      "driver_rating": 68.350953,
+      "driver_rating": 68.039123,
       "qualifying_rating": 67.252912,
-      "race_rating": 69.249351,
+      "race_rating": 68.682386,
       "team": "McLaren",
-      "wet_rating": 36.458714
+      "wet_rating": 37.014543
     },
     {
       "components": {
@@ -331,14 +331,14 @@
         "qualifying_progression": 61.767234,
         "race_gap_pace": 65.599421,
         "recent_race_form": 75.066666,
-        "teammate_delta_performance": 42.475588,
+        "teammate_delta_performance": 43.6104,
         "teammate_qualifying_gap": 42.139518,
         "weekend_practice_pace": 63.84653
       },
       "driver": "PIA",
-      "driver_rating": 62.87449,
+      "driver_rating": 62.965512,
       "qualifying_rating": 60.146815,
-      "race_rating": 65.106224,
+      "race_rating": 65.271718,
       "team": "McLaren",
       "wet_rating": 34.064069
     },
@@ -349,15 +349,15 @@
         "qualifying_pace": 69.90092,
         "qualifying_progression": 63.0,
         "race_gap_pace": 67.332328,
-        "recent_race_form": 68.133334,
-        "teammate_delta_performance": 27.324508,
+        "recent_race_form": 69.0,
+        "teammate_delta_performance": 28.45932,
         "teammate_qualifying_gap": 51.730247,
         "weekend_practice_pace": 71.327359
       },
       "driver": "RUS",
-      "driver_rating": 65.802983,
+      "driver_rating": 66.028066,
       "qualifying_rating": 69.90092,
-      "race_rating": 62.450125,
+      "race_rating": 62.859368,
       "team": "Mercedes",
       "wet_rating": 27.142857
     },
@@ -419,7 +419,7 @@
       "wet_rating": 43.188503
     }
   ],
-  "inputs_hash": "6bb22438b1081a2568fc10421193430d094e44637e0ad9966259e06f0b5b4c86",
+  "inputs_hash": "20edda94c4758e561089941ea5eecb9277bf2f10ec6260533c8679d7f41e6022",
   "season": 2026,
   "source_features": "data/processed/features_season_2026.json",
   "source_summary": "Full Season 2026 Data"

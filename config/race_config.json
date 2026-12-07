@@ -51,7 +51,7 @@
   ],
   "generated_at": "2026-12-06T14:56:59Z",
   "grid_penalties": [],
-  "grid_position_weight": 550.0,
+  "grid_position_weight": 400.0,
   "grid_source": "qualifying",
   "inputs_status": [
     {
@@ -123,11 +123,11 @@
   "overtaking_difficulty": 0.5,
   "prediction_target": "race",
   "prediction_target_label": "Race",
-  "qualifying_noise_scale": 3.0,
+  "qualifying_noise_scale": 6.0,
   "race": "Abu Dhabi Grand Prix",
   "race_date": "2026-12-06",
   "race_grid_penalties": [],
-  "race_noise_scale": 3.0,
+  "race_noise_scale": 2.5,
   "recovery_strength": 0.0,
   "safety_car_probability": 0.25,
   "season": 2026,

@@ -609,3 +609,8 @@
 - [ ] Our verdict on McLaren's $10million-losing penalty (https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/)
 - [ ] McLaren considering review request as Norris penalty costs team third in championship | Formula 1 (https://www.racefans.net/2026/12/06/mclaren-considering-request-for-review-after-norris-penalty-costs-them-third-in-championship/)
 - [ ] Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes (https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Podcast: How McLaren lost to Red Bull twice in Abu Dhabi (https://www.the-race.com/all/podcast-how-mclaren-lost-to-red-bull-twice-in-abu-dhabi/)
+
+## 2026-12-07
+- [ ] Leclerc says he never ‘noticed so much fuss around Ferrari’ before 2026 | Formula 1 (https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/)
+- [ ] Sainz surprised F1 drivers are skipping Abu Dhabi test (https://www.the-race.com/formula-1/sainz-surprised-f1-drivers-are-skipping-abu-dhabi-test/)

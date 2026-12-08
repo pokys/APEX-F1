@@ -601,3 +601,11 @@
 - [ ] Who’s driving what in F1’s post-season test at Yas Marina | Formula 1 (https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/)
 - [ ] “Stay ahead”: McLaren’s instruction to Norris which led to costly post-race penalty | Formula 1 (https://www.racefans.net/2026/12/07/stay-ahead-mclarens-instruction-to-norris-which-led-to-costly-post-race-penalty/)
 - [ ] “Stop telling me useless s*** and put me in front”: Piastri urged McLaren to swap places | Formula 1 (https://www.racefans.net/2026/12/07/stop-telling-me-useless-s-and-put-me-in-front-piastri-urged-mclaren-to-swap-places/)
+
+## 2026-12-08
+- [ ] All 11 F1 teams join forces for London Marathon charity effort (https://www.the-race.com/extra/all-11-f1-teams-join-forces-for-london-marathon-charity-effort/)
+- [ ] Ferrari didn’t focus on its 2026 F1 engine enough, Fred Vasseur admits (https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Formula 2’s newest driver is older than most Formula 1 racers | Formula 1 (https://www.racefans.net/2026/12/08/formula-2s-newest-driver-is-older-than-most-formula-1-racers/)
+- [ ] McLaren revamps F1 junior team for 2027 (https://www.the-race.com/formula-1/mclaren-revamps-f1-junior-team-for-2027/)
+- [ ] Super Formula star makes F2 move after Haas F1 tests (https://www.the-race.com/formula-1/super-formula-star-makes-f2-move-after-haas-f1-tests/)
+- [ ] What F1 teams are learning from 'very important' Abu Dhabi test (https://www.the-race.com/formula-1/what-f1-teams-are-learning-from-very-important-abu-dhabi-test/)

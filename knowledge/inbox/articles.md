@@ -1,31 +1,5 @@
 # F1 Article Inbox
 
-## 2026-11-24
-- [ ] On This Day: McLaren appoint rookie Hamilton as Alonso’s team mate for 2007 | Brief (https://www.racefans.net/2026/11/24/on-this-day-hamilton-joins-mclaren/)
-- [ ] Featured Comment: Herta deserves credit for trying to make the switch from IndyCar | Brief (https://www.racefans.net/2026/11/24/featured-comment-herta-deserves-credit-for-trying-to-make-the-switch-from-indycar/)
-- [ ] Was Hadjar helping himself or Verstappen when he collected a penalty in the pits? | Formula 1 (https://www.racefans.net/2026/11/24/was-hadjar-helping-himself-or-verstappen-when-he-collected-a-penalty-in-the-pits/)
-- [ ] Decision time looms for Colton Herta after 2027 Cadillac F1 snub (https://www.motorsport.com/f1/news/decision-time-looms-for-colton-herta-after-2027-cadillac-f1-snub/10877531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Ducati's ace up its sleeve for 2027? (https://www.the-race.com/promoted/ducatis-ace-up-its-sleeve-motogp-2027/)
-- [ ] Ex-Ford CEO to lead Motorsport UK as David Richards departs (https://www.the-race.com/business/ex-ford-ceo-to-lead-motorsport-uk-as-david-richards-departs/)
-- [ ] F1 pundit calls for real consequences at Ferrari: "I'd chuck Ollie Bearman in for a race" (https://www.motorsport.com/f1/news/chuck-bearman-in-for-a-race-james-hinchcliffe-calls-for-real-consequences-after-ferraris-latest-mel/10877438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] F1's 'cultural relevance' beats its US motorsport competition (https://www.the-race.com/business/f1-cultural-relevance-beats-us-competition-nascar-indycar/)
-- [ ] F1's just had a warning about a push-to-pass future (https://www.the-race.com/formula-1/f1-push-to-pass-overtaking-warning-macau-gp/)
-- [ ] Gary Anderson's alternative F1 V8 engine proposal (https://www.the-race.com/formula-1/f1-v8-future-alternative-framework-gary-anderson/)
-- [ ] Isack Hadjar frustrated – What really happened on Red Bull's team radio in Las Vegas (https://www.motorsport.com/f1/news/isack-hadjar-frustrated-what-really-happened-on-red-bulls-team-radio-in-las-vegas/10877375/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Juan Pablo Montoya explains how Red Bull outsmarted Mercedes at F1 Las Vegas GP (https://www.motorsport.com/f1/news/juan-pablo-montoya-explains-how-red-bulls-deployment-trap-outsmarted-mercedes-in-las-vegas/10877399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] The issue that cost Pierre Gasly a potential "win" at F1's Las Vegas GP (https://www.motorsport.com/f1/news/the-issue-that-cost-pierre-gasly-a-potential-podium-at-f1s-las-vegas-gp/10877501/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Vinales' hugely frustrating MotoGP career ends early (https://www.the-race.com/motogp/maverick-vinales-hugely-frustrating-motogp-career-ends-early/)
-- [ ] What's next for Herta after F1 2027 snub? (https://www.autosport.com/f1/news/whats-next-for-herta-after-f1-2027-snub/10877533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
-- [ ] Where Martin thinks he lost 2026 MotoGP title to Marquez (https://www.the-race.com/motogp/where-martin-thinks-he-lost-2026-motogp-title-to-marquez/)
-- [ ] Why Gran Turismo, not F1, leads the way in sim racing competitions (https://www.the-race.com/extra/why-gran-turismo-not-f1-leads-the-way-in-sim-racing-competitions/)
-- [ ] ‘I’d rather blow up the f***ing engine’: Gasly’s fury over cooling problems | Formula 1 (https://www.racefans.net/2026/11/24/video-id-rather-blow-up-the-fing-engine-gaslys-fury-over-cooling-problems/)
-- [ ] ‘Maybe I’m delusional but I genuinely feel like a podium was possible’ – Lindblad | Formula 1 (https://www.racefans.net/2026/11/24/maybe-im-delusional-but-i-genuinely-feel-like-a-podium-was-possible-lindblad/)
-- [ ] Jolyon Palmer: No rival could match Max Verstappen's fight against George Russell in Las Vegas (https://www.motorsport.com/f1/news/jolyon-palmer-hails-max-verstappens-unbelievable-racecraft-in-george-russell-duel/10877407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Unaired Las Vegas radio reveals Red Bull considered giving up Max Verstappen's lead (https://www.motorsport.com/f1/news/unaired-radio-reveals-red-bull-told-max-verstappen-to-consider-giving-antonelli-the-lead-before-las/10877450/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] What time is F1's 2026 Qatar Grand Prix? Full weekend schedule (https://www.the-race.com/promoted/what-time-is-f1s-2026-qatar-grand-prix-full-weekend-schedule/)
-- [ ] Lando Norris expects 2030 F1 racing to surpass Las Vegas GP spectacle (https://www.motorsport.com/f1/news/lando-norris-admits-some-of-the-overtakes-werent-overtakes-in-vegas-thriller-and-explains-why-2030-/10877443/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Spotlight: IndyCar adds Kansas to 2027 calendar alongside NASCAR | Brief (https://www.racefans.net/2026/11/24/spotlight-indycar-adds-kansas-to-2027-calendar-alongside-nascar/)
-
 ## 2026-11-25
 - [ ] How to watch the 2026 Qatar Grand Prix live this weekend | TV Times (https://www.racefans.net/2026/11/25/how-to-watch-the-2026-qatar-grand-prix-live-this-weekend/)
 - [ ] Stats: Mercedes have disappeared from the podium since their championship win | 2026 Las Vegas Grand Prix stats and facts (https://www.racefans.net/2026/11/25/stats-mercedes-have-disappeared-from-the-podium-since-their-championship-win/)
@@ -637,3 +611,10 @@
 - [ ] McLaren requests review of Norris’s penalty which cost team third in championship | Formula 1 (https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/)
 - [ ] Social Media: Mika Hakkinen’s daughter Ella to race for McLaren in F1 Academy | Brief (https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/)
 - [ ] Spotlight: Penske adds fourth car to run Herta in 2027 Indianapolis 500 | Brief (https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/)
+
+## 2026-12-09
+- [ ] F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win (https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly (https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence (https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Lewis Hamilton: Abu Dhabi GP "a good showing" that I and Charles Leclerc can race cleanly (https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] The great irony in Verstappen's F1 2026 hatred (https://www.the-race.com/formula-1/max-verstappen-f1-2026-mastery-irony-hate-red-bull/)

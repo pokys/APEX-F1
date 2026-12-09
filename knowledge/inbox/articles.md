@@ -611,6 +611,7 @@
 - [ ] McLaren requests review of Norris’s penalty which cost team third in championship | Formula 1 (https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/)
 - [ ] Social Media: Mika Hakkinen’s daughter Ella to race for McLaren in F1 Academy | Brief (https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/)
 - [ ] Spotlight: Penske adds fourth car to run Herta in 2027 Indianapolis 500 | Brief (https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/)
+- [ ] Hamilton responds after Musk disputes his warning children are starving in Gaza | Formula 1 (https://www.racefans.net/2026/12/08/hamilton-responds-musk-disputes-warning-children-starving-gaza/)
 
 ## 2026-12-09
 - [ ] F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win (https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
@@ -618,3 +619,8 @@
 - [ ] Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence (https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Lewis Hamilton: Abu Dhabi GP "a good showing" that I and Charles Leclerc can race cleanly (https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] The great irony in Verstappen's F1 2026 hatred (https://www.the-race.com/formula-1/max-verstappen-f1-2026-mastery-irony-hate-red-bull/)
+- [ ] Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers? | Formula 1 (https://www.racefans.net/2026/12/09/did-verstappen-try-to-benefit-antonelli-when-he-fought-the-mercedes-drivers/)
+- [ ] FIA pushing for General Motors to take Cadillac F1 majority share (https://www.the-race.com/formula-1/fia-pushing-for-general-motors-to-take-cadillac-f1-majority-share/)
+- [ ] Lewis Hamilton: Abu Dhabi GP shows we, Ferrari drivers, can race cleanly (https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Spotlight: Ben Sulayem lobbied F1 drivers directly over Middle East races | Brief (https://www.racefans.net/2026/12/09/spotlight-ben-sulayem-lobbied-f1-drivers-directly-over-middle-east-races/)
+- [ ] Why MotoGP 'most definitely' wants an F1-like cost cap (https://www.the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap/)

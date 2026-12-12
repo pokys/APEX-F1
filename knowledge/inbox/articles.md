@@ -572,3 +572,7 @@
 - [ ] Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season (https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] When did Formula 1 become so fashionable? (https://www.the-race.com/business/when-did-formula-1-become-so-fashionable/)
 - [ ] Why Herta turned down 2027 Cadillac F1 reserve offer (https://www.the-race.com/formula-1/why-herta-turned-down-2027-cadillac-f1-reserve-offer/)
+
+## 2026-12-12
+- [ ] McLaren's Abu Dhabi right of review rejected (https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Red Bull retains third in F1 standings as McLaren's right of review is rejected (https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)

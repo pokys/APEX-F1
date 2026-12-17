@@ -489,3 +489,6 @@
 - [ ] What we learned from Ferrari's first post-Vasseur event (https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/)
 - [ ] Why Ferrari's deficit in F1 is not just about power (https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship' (https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+
+## 2026-12-17
+- [ ] On This Day: Ben Sulayem wins FIA president election | Brief (https://www.racefans.net/2026/12/17/on-this-day-0/)

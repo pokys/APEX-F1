@@ -483,3 +483,5 @@
 
 ## 2026-12-18
 - [ ] Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT (https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Antonelli’s huge swing in form against Russell decided the 2026 F1 title fight | 2026 F1 team mates head-to-head (https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/)
+- [ ] Audi to exploit F1's forgotten tech trick for 2027 (https://www.the-race.com/formula-1/audi-to-exploit-f1-forgotten-tech-trick-for-2027/)

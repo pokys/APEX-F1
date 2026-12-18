@@ -480,3 +480,6 @@
 - [ ] Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships | Formula 1 (https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/)
 - [ ] Ferrari urged to put Lewis Hamilton "in the room" to pick Fred Vasseur’s replacement by F1 pundit (https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car (https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+
+## 2026-12-18
+- [ ] Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT (https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

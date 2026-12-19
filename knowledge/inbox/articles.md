@@ -464,3 +464,9 @@
 - [ ] Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027 (https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Cadillac opens factory for F1 2030 V8 engines (https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run (https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+
+## 2026-12-19
+- [ ] Cadillac opens factory for F1 2030 V8 engines (https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored (https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Has Norris's team entered F2 at the perfect time? (https://www.the-race.com/business/has-lando-norris-team-entered-f2-at-perfect-time/)
+- [ ] Only one F1 team would have dithered over re-signing Lawson after a season like that | 2026 F1 team mates head-to-head (https://www.racefans.net/2026/12/19/only-one-f1-team-would-have-dithered-over-re-signing-lawson-after-a-season-like-that/)

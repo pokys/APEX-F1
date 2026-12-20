@@ -424,3 +424,6 @@
 - [ ] Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him (https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit (https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Max Verstappen recalls how Gianpiero Lambiase overcame his "total disaster" radio problems (https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+
+## 2026-12-20
+- [ ] Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head (https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/)

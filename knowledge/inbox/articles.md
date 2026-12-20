@@ -427,3 +427,10 @@
 
 ## 2026-12-20
 - [ ] Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head (https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/)
+- [ ] Eddie Irvine dismisses "bulls**t" idea that Michael Schumacher's work ethic set him apart (https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team (https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit (https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Sainz asserts himself in second year alongside Albon – as Williams take a huge step backwards | 2026 F1 team mates head-to-head (https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/)
+- [ ] Three things Ferrari’s CEO wants the Scuderia to improve on in 2027 (https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Which team produced the best (and worst) special livery design of 2026? | Debates and Polls (https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/)
+- [ ] Why Colton Herta failed to crack F1 (https://www.the-race.com/formula-1/why-colton-herta-failed-to-crack-f1/)

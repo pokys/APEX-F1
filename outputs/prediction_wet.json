@@ -9,7 +9,7 @@
     "reference_date": "2026-12-21",
     "stale_threshold_days": 21.0
   },
-  "deterministic_run_id": "d05e5115c9cdc611026e",
+  "deterministic_run_id": "a493e462454a3d04bef3",
   "drivers": [
     {
       "dnf_probability": 0.108,
@@ -782,7 +782,7 @@
       "win_probability": 0.0
     }
   ],
-  "generated_at": "2026-12-21T04:46:45Z",
+  "generated_at": "2026-12-21T13:35:53Z",
   "inputs_used": [
     {
       "source": "qualifying",
@@ -812,7 +812,7 @@
   ],
   "integrity": {
     "driver_ratings_hash": "36b17c8149ea",
-    "race_config_hash": "2b2b503e61cc",
+    "race_config_hash": "bccf1e1efde3",
     "team_ratings_hash": "6e20f07b4342"
   },
   "prediction_target": "race",

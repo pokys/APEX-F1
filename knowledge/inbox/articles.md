@@ -352,3 +352,9 @@
 - [ ] The key factor behind Racing Bulls' best ever F1 season in 2026 (https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] F1 presenter identifies "one person" who could restore success at Ferrari (https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins (https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+
+## 2026-12-22
+- [ ] Gary Anderson's team-by-team F1 2026 review (https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review/)
+- [ ] Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | Formula 1 (https://www.racefans.net/2026/12/22/low-ratings-keep-all-2026-f1-races-out-of-racefans-readers-top-100/)
+- [ ] Why Miami was the first sign Piastri needed driving style change (https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Why Miami was the first sign Piastri needed to change his driving style for F1 2026 (https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)

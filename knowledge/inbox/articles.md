@@ -315,6 +315,7 @@
 - [ ] The key factor behind Racing Bulls' best ever F1 season in 2026 (https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] F1 presenter identifies "one person" who could restore success at Ferrari (https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins (https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Another Aston Martin reshuffle as ex-CEO/team boss leaves (https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/)
 
 ## 2026-12-22
 - [ ] Gary Anderson's team-by-team F1 2026 review (https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review/)
@@ -330,3 +331,11 @@
 - [ ] The structural disconnect that Marcin Budkowski is addressing at Cadillac (https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Guenther Steiner warns Christian Horner and Ferrari could clash (https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola (https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+
+## 2026-12-23
+- [ ] Jody Scheckter tells Ferrari to "fire one of them" after Lewis Hamilton-Charles Leclerc clashes (https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] The Formula 1 cars of 2026 ranked from slowest to fastest | Formula 1 (https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/)
+- [ ] What went wrong for Oscar Piastri - and what he's doing about it (https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it/)
+- [ ] Why Gianpiero Lambiase is "really proud" of 2025 despite losing the F1 title (https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise (https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise (https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)

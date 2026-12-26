@@ -301,3 +301,5 @@
 - [ ] Honda details the reasons behind its struggles in F1 2026 (https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
 - [ ] Honda reveals why its "unique technology" no longer worked under F1's new rules (https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Why Alonso's actually F1 2026's third-best driver (https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/)
+- [ ] F1 2026 recap: Williams fails to deliver (https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Ferrari’s next team principal? Christian Horner’s autobiography “Drive” reviewed | Review (https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/)

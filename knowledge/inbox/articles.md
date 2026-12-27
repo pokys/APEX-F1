@@ -284,3 +284,7 @@
 - [ ] “He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo (https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes (https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open (https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+
+## 2026-12-27
+- [ ] Farewell 1000cc: How MotoGP's greatest bikes were spoiled (https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/)
+- [ ] Which three drivers surprised our readers by beating their team mates in 2026? | Formula 1 (https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/)

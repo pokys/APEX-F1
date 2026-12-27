@@ -288,3 +288,10 @@
 ## 2026-12-27
 - [ ] Farewell 1000cc: How MotoGP's greatest bikes were spoiled (https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/)
 - [ ] Which three drivers surprised our readers by beating their team mates in 2026? | Formula 1 (https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/)
+- [ ] FIA pleased with one aspect of F1's 2026 regulations: "We do get things right at times" (https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound (https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Moreira charged over Christmas Eve drink-driving incident (https://www.the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident/)
+- [ ] The one aspect of F1's rule change that hasn't been as bad as feared (https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] This is how close Max Verstappen really came to retiring from F1 in 2026 (https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Verstappen seriously considered F1 retirement in 2026 (https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] What's really behind Haas's multi-million dollar F1 problem (https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/)

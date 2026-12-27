@@ -295,3 +295,4 @@
 - [ ] This is how close Max Verstappen really came to retiring from F1 in 2026 (https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Verstappen seriously considered F1 retirement in 2026 (https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
 - [ ] What's really behind Haas's multi-million dollar F1 problem (https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/)
+- [ ] F1 2026 recap: Audi’s solid if unspectacular debut season (https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

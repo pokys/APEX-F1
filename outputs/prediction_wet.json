@@ -1,15 +1,15 @@
 {
   "data_freshness": {
-    "days_since_latest_event": 21,
-    "days_until_next_race": -21,
-    "is_stale": false,
+    "days_since_latest_event": 22,
+    "days_until_next_race": -22,
+    "is_stale": true,
     "latest_completed_date": "2026-12-06",
     "latest_completed_event": "Abu Dhabi Grand Prix",
     "next_race_date": "2026-12-06",
-    "reference_date": "2026-12-27",
+    "reference_date": "2026-12-28",
     "stale_threshold_days": 21.0
   },
-  "deterministic_run_id": "fcdec4250f7fe9cb1109",
+  "deterministic_run_id": "d4095a6b4436c1405363",
   "drivers": [
     {
       "dnf_probability": 0.108,
@@ -782,7 +782,7 @@
       "win_probability": 0.0
     }
   ],
-  "generated_at": "2026-12-27T20:27:34Z",
+  "generated_at": "2026-12-28T00:43:30Z",
   "inputs_used": [
     {
       "source": "qualifying",
@@ -812,7 +812,7 @@
   ],
   "integrity": {
     "driver_ratings_hash": "36b17c8149ea",
-    "race_config_hash": "ee83280b7713",
+    "race_config_hash": "61279feea85a",
     "team_ratings_hash": "6e20f07b4342"
   },
   "prediction_target": "race",

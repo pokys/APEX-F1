@@ -1,21 +1,5 @@
 # F1 Article Inbox
 
-## 2026-12-13
-- [ ] Aston Martin ends controversial Ondas F1 sponsorship agreement (https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
-- [ ] Aston Martin splits with F1 sponsor after staff boycott report (https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report/)
-- [ ] Aston Martin terminates controversial F1 sponsorship deal with military contractor (https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Charles Leclerc spotted driving rare Ferrari in Monaco after "season to learn from" (https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar (https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap (https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Poll: Vote for your 2027 RaceFans Formula 1 Driver of the Year | Debates and Polls (https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/)
-- [ ] The story behind F1's world championship trophy (https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
-- [ ] The story behind F1's world championship trophy (https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] What F1's V8 framework really means – and the key factor that wasn't publicly announced (https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
-- [ ] What F1's V8 framework really means – and the key factor that wasn't publicly announced (https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Why Honda's 2027 F1 engine is already in trouble (https://www.the-race.com/formula-1/why-hondas-2027-f1-engine-is-already-in-trouble/)
-- [ ] Why Lewis Hamilton feels "two and a half years younger” in hunt for F1 title (https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
-- [ ] Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year | Debates and Polls (https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/)
-
 ## 2026-12-14
 - [ ] 'I was told I'd be an F1 driver' - Dunne's wild path to F2 title (https://www.the-race.com/formula-1/i-was-told-id-be-an-f1-driver-dunnes-wild-path-to-f2-title/)
 - [ ] Antonelli’s record-breaking F1 campaign in numbers (https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
@@ -296,3 +280,4 @@
 - [ ] Verstappen seriously considered F1 retirement in 2026 (https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
 - [ ] What's really behind Haas's multi-million dollar F1 problem (https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/)
 - [ ] F1 2026 recap: Audi’s solid if unspectacular debut season (https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids (https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)

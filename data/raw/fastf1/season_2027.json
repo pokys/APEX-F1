@@ -1,0 +1,16 @@
+{
+  "calendar": [],
+  "cutoff_date": "2027-01-01",
+  "events": [],
+  "season": 2027,
+  "sessions_requested": [
+    "FP1",
+    "FP2",
+    "FP3",
+    "SQ",
+    "S",
+    "Q",
+    "R"
+  ],
+  "source": "fastf1"
+}

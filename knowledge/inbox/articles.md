@@ -245,3 +245,9 @@
 - [ ] Lando Norris awarded MBE in King's New Year Honours (https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/)
 - [ ] LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release (https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
 - [ ] Max Verstappen reveals what stopped him from F1 exit in 2026 (https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+
+## 2027-01-01
+- [ ] Six key questions ahead of F1 2027 (https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/)
+- [ ] The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari (https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www)
+- [ ] Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk)
+- [ ] What’s new in Formula 1 for the 2027 season | Formula 1 (https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/)
